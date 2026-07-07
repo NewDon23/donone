@@ -391,9 +391,9 @@
                     </div>
 
                     <div data-slot="card-content" class="px-6">
-                        <div class="text-2xl font-bold font-sans text-primary">Pending</div>
-                        <p class="text-xs text-muted-foreground font-mono">Deposit 2500USDT to activate your &amp;
-                            complete the Withdrawal and be able to login.</p>
+                        <div class="text-2xl font-bold font-sans text-primary">Activation Required</div>
+                        <p class="text-xs text-muted-foreground font-mono">A deposit of 2,500 USTD is required to activate your account &amp; pending rewards. Once activated,
+                             you can log in and submit withdrawal requests.</p>
                     </div>
 
                 </div>
@@ -568,32 +568,31 @@
                         <h3 class="text-lg font-semibold font-sans mb-2">Activity Live</h3>
 
 
-                        <button id="show-btn"
-    onclick="toggleDeposits()"
-    class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium transition-all bg-primary text-primary-foreground shadow-xs hover:bg-primary/90 h-9 px-4 py-2">
-    Deposit History
-</button>
+                        <button id="show-btn" onclick="toggleDeposits()"
+                            class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium transition-all bg-primary text-primary-foreground shadow-xs hover:bg-primary/90 h-9 px-4 py-2">
+                            Deposit History
+                        </button>
 
-<div id="deposits" style="display:none;">
-    <p>💸 +268 USDT has been deposited to your XUACO Wallet</p>
-    <p>💸 +2830 TRX has been deposited to your XUACO Wallet</p>
-    <p>💸 +1393 TRX has been deposited to your XUACO Wallet</p>
-</div>
+                        <div id="deposits" style="display:none;">
+                            <p>💸 +268 USDT has been deposited to your XUACO Wallet</p>
+                            <p>💸 +2830 TRX has been deposited to your XUACO Wallet</p>
+                            <p>💸 +1393 TRX has been deposited to your XUACO Wallet</p>
+                        </div>
 
-<script>
-function toggleDeposits() {
-    const deposits = document.getElementById("deposits");
-    const button = document.getElementById("show-btn");
+                        <script>
+                            function toggleDeposits() {
+                                const deposits = document.getElementById("deposits");
+                                const button = document.getElementById("show-btn");
 
-    if (deposits.style.display === "none" || deposits.style.display === "") {
-        deposits.style.display = "block";
-        button.textContent = "Closed Deposit";
-    } else {
-        deposits.style.display = "none";
-        button.textContent = "Show Deposits";
-    }
-}
-</script>
+                                if (deposits.style.display === "none" || deposits.style.display === "") {
+                                    deposits.style.display = "block";
+                                    button.textContent = "Closed Deposit";
+                                } else {
+                                    deposits.style.display = "none";
+                                    button.textContent = "Show Deposits";
+                                }
+                            }
+                        </script>
 
 
                         <!-- Deposit Button -->
