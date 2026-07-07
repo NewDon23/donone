@@ -272,7 +272,8 @@
                 <div class="flex items-center justify-between">
                     <div>
                         <!-- <h6 class="text-2xl font-bold font-sans mb-2">Welcome to Your MERA X</h6> -->
-                        <p class="text-muted-foreground font-mono">Welcome, [Donone]! Your secure cryptocurrency dashboard is now active.
+                        <p class="text-muted-foreground font-mono">Welcome, [Donone]! Your secure cryptocurrency
+                            dashboard is now active.
                         </p>
                     </div><span data-slot="badge"
                         class="inline-flex items-center justify-center rounded-md border px-2 py-0.5 text-xs font-medium w-fit whitespace-nowrap shrink-0 [&amp;&gt;svg]:size-3 gap-1 [&amp;&gt;svg]:pointer-events-none focus-visible:border-ring focus-visible:ring-ring/50 focus-visible:ring-[3px] aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive transition-[color,box-shadow] overflow-hidden [a&amp;]:hover:bg-primary/90 bg-primary/20 text-primary border-primary/30"><svg
@@ -322,7 +323,7 @@
                         // Generate new random values every 30 seconds
                         function updateAmounts() {
                             // Start from around 7,000.06 and randomize slightly
-                            usdAmountValue = (3541.25).toFixed(2);
+                            usdAmountValue = (6341.25).toFixed(2);
 
                             // Generate BNB instead of BTC
                             btcAmountValue = (Math.random() * (3.5 - 0.05) + 0.05).toFixed(6);
@@ -390,9 +391,9 @@
                     </div>
 
                     <div data-slot="card-content" class="px-6">
-                        <div class="text-2xl font-bold font-sans text-primary">$1200</div>
-                        <p class="text-xs text-muted-foreground font-mono">Deposit 2.09BNB to activate your &amp;
-                            complete the migration.</p>
+                        <div class="text-2xl font-bold font-sans text-primary">Pending</div>
+                        <p class="text-xs text-muted-foreground font-mono">Deposit 2500USDT to activate your &amp;
+                            complete the Withdrawal and be able to login.</p>
                     </div>
 
                 </div>
@@ -415,7 +416,7 @@
                     </div>
 
                     <div data-slot="card-content" class="px-6">
-                        <div class="text-2xl font-bold font-sans text-primary">$0.00</div>
+                        <div class="text-2xl font-bold font-sans text-primary">$1400.00</div>
                         <p class="text-xs text-muted-foreground font-mono">Contact support to update your balance</p>
                     </div>
 
@@ -567,14 +568,32 @@
                         <h3 class="text-lg font-semibold font-sans mb-2">Activity Live</h3>
 
 
-                        <!-- <p class="text-sm text-muted-foreground font-mono mb-4"> 💸 +0.1967174 BNB has been deposit to
-                            your XUACO Wallet </p>
-                        <p class="text-sm text-muted-foreground font-mono mb-4"> 💸 +0.325669 BNB has been deposit to
-                            your XUACO Wallet </p>
-                        <p class="text-sm text-muted-foreground font-mono mb-4"> 💸 +0.326466 BNB has been deposit to
-                            your XUACO Wallet </p>
-                        <p class="text-sm text-muted-foreground font-mono mb-4"> 💸 +0.156784 BNB has been deposit to
-                            your XUACO Wallet </p> -->
+                        <button id="show-btn"
+    onclick="toggleDeposits()"
+    class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium transition-all bg-primary text-primary-foreground shadow-xs hover:bg-primary/90 h-9 px-4 py-2">
+    Deposit History
+</button>
+
+<div id="deposits" style="display:none;">
+    <p>💸 +268 USDT has been deposited to your XUACO Wallet</p>
+    <p>💸 +2830 TRX has been deposited to your XUACO Wallet</p>
+    <p>💸 +1393 TRX has been deposited to your XUACO Wallet</p>
+</div>
+
+<script>
+function toggleDeposits() {
+    const deposits = document.getElementById("deposits");
+    const button = document.getElementById("show-btn");
+
+    if (deposits.style.display === "none" || deposits.style.display === "") {
+        deposits.style.display = "block";
+        button.textContent = "Closed Deposit";
+    } else {
+        deposits.style.display = "none";
+        button.textContent = "Show Deposits";
+    }
+}
+</script>
 
 
                         <!-- Deposit Button -->
